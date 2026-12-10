@@ -9,7 +9,7 @@ equality on all three extensions. The per-extension content belongs to
 [shadows](shadows.md).
 
 ## Governing decisions
-**None** as a record. `CLAUDE.md` → "Boundary" states the rule this territory
+**None** as a record. `AGENTS.md` → "Boundary" states the rule this territory
 keeps.
 
 ## Design model
@@ -18,7 +18,7 @@ keeps.
   google_fonts mode (`DartThemeGenerator.generate`). `foundation.dart` is
   imported directly because `material.dart` does not re-export `listEquals`.
   Every factory signature therefore takes primitives or a structural record
-  (`README.md` → "Building a theme at runtime"; `CLAUDE.md` → "Boundary").
+  (`README.md` → "Building a theme at runtime"; `AGENTS.md` → "Boundary").
 - **Section order is fixed:** ColorScheme, Colors, Radius, Shadows, Theme,
   BuildContext (`generate`).
 - **Value equality on every extension.** `ThemeData` compares extensions by
@@ -34,7 +34,7 @@ keeps.
 
 ## Code
 - `lib/src/generator/dart_theme_generator.dart`: `DartThemeGenerator` (`generate`, `classPrefix`, `fontMode`), `_writeValueEquality`, `_writeThemeClass`, `_writeBuildContextExtension`, `_lowerFirst`
-- `example/lib/theme/tweakcn_theme.g.dart`: the committed output, regenerated and never hand-edited (`CLAUDE.md`)
+- `example/lib/theme/tweakcn_theme.g.dart`: the committed output, regenerated and never hand-edited (`AGENTS.md`)
 - tests: `test/generator/dart_theme_generator_test.dart`; `example/test/tweakcn_theme_test.dart` group `value equality`; `example/test/app_test.dart`
 
 ## Reference behaviour
