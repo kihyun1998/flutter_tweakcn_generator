@@ -30,11 +30,20 @@ Release); `AGENTS.md` keeps the PR-or-`main` rule.
   `/Volumes/T7/GitHub` on the maintainer's machine; derive the list at the
   time, never store it. A consumer may depend on the package twice, as a
   `dev_dependency` and as a `dependency`.
+- **Publishing is a tag push, approved in GitHub.** Pushing a `v<version>` tag
+  runs `.github/workflows/publish.yml`, which waits for approval in the GitHub
+  environment `pub.dev` and then runs dart-lang's reusable workflow,
+  `dart-lang/setup-dart/.github/workflows/publish.yml@v1`. pub.dev accepts the
+  upload only because its admin page names this repository, the tag pattern
+  `v{{version}}` and that environment, and only when `pubspec.yaml`'s `version`
+  equals the tag's (dart.dev "Automated publishing", read 2026-12-10). The tag
+  push asks for a publish; approving the run is the publish.
 
 ## Code
 - `pubspec.yaml`: `version`, `environment`, dependency ranges
 - `CHANGELOG.md`, `README.md`, `doc/riverpod.md`, `LICENSE`, `.pubignore`
 - `example/`: shipped as the package's example
+- `.github/workflows/publish.yml`
 
 ## Reference behaviour
 **None.**
