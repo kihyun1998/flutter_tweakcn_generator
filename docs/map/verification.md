@@ -9,11 +9,11 @@ This territory is how the repo proves a change. It covers:
 - the two CI jobs that run them.
 
 ## Governing decisions
-**None** as a record. `CLAUDE.md` → "Verifying a change to the generator" is the
+**None** as a record. `AGENTS.md` → "Verifying a change to the generator" is the
 recipe.
 
 ## Design model
-From `CLAUDE.md`, `.github/workflows/ci.yml`, `dart_test.yaml` and the verifier's dartdoc.
+From `AGENTS.md`, `.github/workflows/ci.yml`, `dart_test.yaml` and the verifier's dartdoc.
 - **`dart test` compares text to text.** A file that does not compile, such as a
   `ColorScheme` missing a newly required parameter or a misspelled
   `GoogleFonts` method, passes it. The builder produced no output at all while

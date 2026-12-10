@@ -27,7 +27,7 @@ Add or rename a field on one side only, and a runtime consumer's
 ## Discovery history
 - The record shape was chosen for #15 (`2b5ce8b`). Its dartdoc says the example's
   tests are the only place both declarations are compiled together.
-- `CLAUDE.md` names this as the one seam that only `cd example && flutter test`
+- `AGENTS.md` names this as the one seam that only `cd example && flutter test`
   type-checks. Confirmed by `example/test/tweakcn_theme_test.dart`,
   `takes shadow data naming no type from this package`.
 

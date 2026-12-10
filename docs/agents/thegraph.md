@@ -2,7 +2,7 @@
 
 ## What this project is
 
-See the opening line of [`CLAUDE.md`](../../CLAUDE.md).
+See the opening line of [`AGENTS.md`](../../AGENTS.md).
 
 ## References
 

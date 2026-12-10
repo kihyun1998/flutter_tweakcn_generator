@@ -66,7 +66,7 @@ What the system does, from the pasted CSS to the consumer's app:
 
 The package's source under `lib/` and `bin/`, `tool/`, the tests, `example/`, CI,
 and what ships to pub.dev. Out of scope:
-- `docs/agents/` and `CLAUDE.md`, which are agent guidance, not system
+- `docs/agents/`, `CLAUDE.md` and `AGENTS.md`, which are agent guidance, not system
   behaviour;
 - `example/`'s platform folders, which are Flutter scaffolding;
 - the `doc/` guide except as a shipped surface.

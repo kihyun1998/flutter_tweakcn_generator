@@ -7,7 +7,7 @@ undefined ones. This is the only code in the package that writes a file the
 package does not own.
 
 ## Governing decisions
-**None** as a record. `CLAUDE.md` → "Boundary" gives the consumer everything in
+**None** as a record. `AGENTS.md` → "Boundary" gives the consumer everything in
 `pubspec.yaml` outside the fonts block this package writes.
 
 ## Design model

@@ -1,6 +1,6 @@
 # Test runner configuration.
 #
-# The default run includes everything. `dart test` is the gate CLAUDE.md and
+# The default run includes everything. `dart test` is the gate AGENTS.md and
 # README name, so it must not silently skip the tests that prove a fix — a gate
 # whose scope quietly narrowed reports green having inspected less than it
 # claims. The fast loop is the opt-in, not the default.

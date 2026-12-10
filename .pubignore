@@ -10,4 +10,5 @@ example/build/
 
 # Agent tooling config — not useful to package consumers
 CLAUDE.md
+AGENTS.md
 docs/
