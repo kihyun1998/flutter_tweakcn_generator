@@ -1,0 +1,18 @@
+name: Publish to pub.dev
+
+# pub.dev accepts an OIDC-authenticated publish only from a workflow started by
+# a tag push matching the package's tag pattern (v{{version}}), in the
+# environment named on its admin page:
+# https://dart.dev/tools/pub/automated-publishing
+on:
+  push:
+    tags:
+      - 'v[0-9]+.[0-9]+.[0-9]+*'
+
+jobs:
+  publish:
+    permissions:
+      id-token: write
+    uses: dart-lang/setup-dart/.github/workflows/publish.yml@v1
+    with:
+      environment: pub.dev
